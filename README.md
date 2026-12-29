@@ -1,6 +1,4 @@
-# CNN from Scratch: CIFAR-10 Image Classifier
-
-**Project A** of the Deep Learning practical (PR 3), Red & White Skill Education.
+# CNN : CIFAR-10 Image Classifier
 
 Image classification on CIFAR-10, from LeNet-5 and a custom CNN to transfer learning with MobileNetV2.
 
@@ -108,4 +106,3 @@ Open `CNN_CIFAR10_Image_Classifier.ipynb` and run all cells. A GPU is recommende
 **Harshal Vora**
 - GitHub: [HarshalVora86](https://github.com/HarshalVora86)
 - LinkedIn: [harshal-vora-344601251](https://www.linkedin.com/in/harshal-vora-344601251/)
-- Repository: [CNN-CIFAR10-Image-Classifier](https://github.com/HarshalVora86/CNN-CIFAR10-Image-Classifier)
