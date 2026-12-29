@@ -1,0 +1,7 @@
+Model,Architecture,Augmentation,Transfer Learning,Test Accuracy,Parameters
+LeNet-5,LeNet-5,None,No,0.5386000275611877,62006
+CNN scratch,Custom CNN,None,No,0.7949000000953674,175018
+CNN + aug,Custom CNN,ImageDataGenerator,No,0.8474000096321106,175018
+CNN + Keras aug,Custom CNN,Keras layers,No,0.7649000287055969,175018
+MobileNetV2 FE,MobileNetV2,None,Feature extraction,0.8539000153541565,2423242
+MobileNetV2 FT,MobileNetV2,None,Fine-tuned,0.866100013256073,2423242
