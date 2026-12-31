@@ -87,7 +87,7 @@ MobileNetV2 (ImageNet weights) was used for feature extraction, then its top 30 
 A residual block adds a shortcut around convolution layers, so gradients can flow more easily in deep networks. It is built with the Keras Functional API (the block is demonstrated, not trained).
 
 ## Video explanation
-[Watch the video explanation](https://youtu.be/your-video-link)
+[Watch the video explanation](https://drive.google.com/file/d/1HTcqD0qYjY7_WOJgiYNnrMjP807U0blV/view?usp=sharing)
 
 ## Tools
 Python, TensorFlow/Keras, NumPy, Pandas, Matplotlib, SciPy, scikit-learn, Google Colab
